@@ -64,3 +64,13 @@ h5{
     text-align: center;
     font-size: 1.5em;
 }
+
+#playAgain{
+
+    margin-left: 680px;
+    width: 150px;
+    height: 50px;
+    font-size: 1.5em;
+    align-items: center;
+    border-radius: 15px;
+}

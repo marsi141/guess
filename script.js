@@ -1,6 +1,6 @@
 const button = document.getElementById("button");
 const input = document.getElementById("input");
-
+const playAgain = document.getElementById("playAgain");
 let secretNumber = Math.floor(Math.random()*100)+1;
 let guess;
 let guesses=0;
@@ -17,7 +17,7 @@ const remain= Math.abs(secretNumber - guess);
             document.getElementById("myH3").textContent = "BULLSEYE!You guessed the secret number!";
             document.getElementById("myH3").style.color="green";
             document.getElementById("myH4").textContent = "";
-            
+            guesses=0;
         }
         
         else if (guess < 1 || guess > 100) {
@@ -97,5 +97,12 @@ document.getElementById("myH3").style.color="darkblue";
 
 }
 
+playAgain.onclick = function() {
 
+guesses=0;
+document.getElementById("myH3").textContent = "";
+document.getElementById("myH5").textContent = `Guesses: ${guesses}`;
+    
+
+}
 
